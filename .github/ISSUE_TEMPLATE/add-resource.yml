@@ -1,0 +1,92 @@
+name: 添加新资源
+description: 推荐一个新的 AI 安全代理项目
+title: "[Add] "
+labels: ["enhancement"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢您推荐新资源！请填写以下信息。
+
+  - type: input
+    id: project-name
+    attributes:
+      label: 项目名称
+      description: 项目的官方名称
+      placeholder: 例如：Velociraptor
+    validations:
+      required: true
+
+  - type: input
+    id: project-url
+    attributes:
+      label: 项目链接
+      description: 项目的 GitHub 仓库或官方网站链接
+      placeholder: https://github.com/...
+    validations:
+      required: true
+
+  - type: textarea
+    id: project-description
+    attributes:
+      label: 项目描述
+      description: 简要描述项目的功能和用途（不超过 50 字）
+      placeholder: 一句话描述...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      description: 选择项目所属的分类
+      options:
+        - 威胁检测与监控
+        - 漏洞扫描与管理
+        - 自动化事件响应
+        - 威胁情报分析
+        - SOC 自动化
+        - 身份与访问管理
+        - 网络安全
+        - 恶意软件分析
+        - 社会工程防护
+        - 云安全
+        - 安全研究与学习
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: language
+    attributes:
+      label: 主要编程语言
+      description: 项目使用的主要编程语言
+      placeholder: 例如：Python, Go, C++
+    validations:
+      required: true
+
+  - type: dropdown
+    id: license
+    attributes:
+      label: 许可证
+      description: 项目的开源许可证类型
+      options:
+        - MIT
+        - Apache-2.0
+        - GPL-2.0
+        - GPL-3.0
+        - BSD-3-Clause
+        - AGPL-3.0
+        - LGPL-3.0
+        - Proprietary
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: 附加信息
+      description: 任何其他相关信息（可选）
+      placeholder: 补充说明...

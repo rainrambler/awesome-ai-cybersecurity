@@ -1,0 +1,53 @@
+name: 功能建议
+description: 提出新的功能建议或改进意见
+title: "[Suggestion] "
+labels: ["enhancement"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        有好的想法吗？我们很乐意听取您的建议！
+
+  - type: textarea
+    id: suggestion-description
+    attributes:
+      label: 建议描述
+      description: 详细描述您的建议
+      placeholder: 请详细描述您的想法...
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-solved
+    attributes:
+      label: 要解决的问题
+      description: 这个建议将解决什么问题？
+      placeholder: 问题描述...
+    validations:
+      required: false
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: 建议的解决方案
+      description: 您期望如何实现这个功能？
+      placeholder: 解决方案...
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 替代方案
+      description: 您考虑过哪些替代方案？
+      placeholder: 替代方案...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: 附加上下文
+      description: 任何其他相关信息
+      placeholder: 补充信息...

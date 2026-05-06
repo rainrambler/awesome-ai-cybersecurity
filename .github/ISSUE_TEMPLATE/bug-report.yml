@@ -1,0 +1,79 @@
+name: 问题报告
+description: 报告失效链接或内容问题
+title: "[Bug] "
+labels: ["bug"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        发现问题了？请帮助我们改进！
+        请提供尽可能多的细节以便我们快速定位和修复问题。
+
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: 问题描述
+      description: 详细描述遇到的问题
+      placeholder: 请详细描述问题...
+    validations:
+      required: true
+
+  - type: input
+    id: affected-link
+    attributes:
+      label: 受影响的链接
+      description: 出现问题的链接（如果有）
+      placeholder: https://...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: bug-type
+    attributes:
+      label: 问题类型
+      options:
+        - 失效链接
+        - 错误信息
+        - 格式问题
+        - 缺失内容
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: 期望行为
+      description: 您期望的正确行为是什么？
+      placeholder: 期望...
+    validations:
+      required: false
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: 实际行为
+      description: 实际发生了什么？
+      placeholder: 实际...
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: 复现步骤
+      description: 复现问题的步骤
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: 附加上下文
+      description: 任何其他有助于解决问题的信息
+      placeholder: 补充信息...

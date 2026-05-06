@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/awesome-github-template/awesome-ai-cybersecurity/discussions
+    about: 在 Discussions 中提问或讨论一般性问题
+  - name: Security Issues
+    url: https://github.com/awesome-github-template/awesome-ai-cybersecurity/security
+    about: 如需报告安全问题，请查看我们的安全政策
