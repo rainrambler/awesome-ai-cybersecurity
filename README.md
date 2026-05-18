@@ -267,6 +267,7 @@ AI technology plays an important role in detecting and defending against social 
 
 | Project | Description | Language | License |
 |---------|-------------|----------|---------|
+| [APort Agent Guardrails](https://aport.io) | Pre-action authorization guardrails for AI agents and MCP/tool-use workflows. | Runtime authorization guardrails | Runtime authorization guardrails |
 | [PhishTank](https://github.com/phishtank/phishTank) | Phishing website database | PHP | GPL-3.0 |
 | [AI-Phishing-Detector](https://github.com/ai-phish/AI-Phishing-Detector) | AI phishing detection system | Python | MIT |
 | [GoPhish](https://github.com/gophish/gophish) | Open-source phishing simulation framework | Go | MIT |
