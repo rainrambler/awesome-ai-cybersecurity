@@ -86,6 +86,7 @@ AI technology is revolutionizing the vulnerability discovery and management proc
 
 | Project | Description | Language | License |
 |---------|-------------|----------|---------|
+| [Darkmoon](https://github.com/ASCIT31/Dark-Moon) | Autonomous AI penetration testing platform for web, API, Active Directory and Kubernetes | Python | GPL-3.0 |
 | [Nuclei](https://github.com/projectdiscovery/nuclei) | Fast vulnerability scanner template engine | Go | MIT |
 | [OpenVAS](https://github.com/greenbone/openvas) | Comprehensive vulnerability scanning and management system | C | GPL-2.0 |
 | [AI-Vulnerability-Scanner](https://github.com/risk-repair/AI-Vulnerability-Scanner) | AI-powered intelligent vulnerability scanner | Python | MIT |
